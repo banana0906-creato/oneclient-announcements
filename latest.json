@@ -1,7 +1,7 @@
 {
-  "version": "2.14.6",
-  "notes": "Apple Silicon 版新增「更新並重新開啟」。安裝 2.14.6 後，下次有新版時可一鍵下載、驗證、替換並重開啟動器。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.6",
-  "dmg_sha256": "946bd06f4243a541aee0298bcb003fafc9e49dc7e9f8820522aeb1c3fdd885bd",
-  "dmg_size": 36483087
+  "version": "2.14.7",
+  "notes": "2.14.7 內建 Extreme FPS 1.3.0-beta.1。相容的 cpvp 實例可選擇安裝測試版，並在實例設定內回復 1.2.0。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.7",
+  "dmg_sha256": "0f435b855c1b03f79af9388a1c5eca1763480cf607edf26b1324c732a6638bb9",
+  "dmg_size": 36515416
 }
