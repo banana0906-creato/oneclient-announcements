@@ -1,0 +1,5 @@
+{
+  "version": "2.14.4",
+  "notes": "Apple Silicon 版新增啟動時版本提醒。發現新版時，點「開啟私人下載頁」即可查看安裝包。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.4"
+}
