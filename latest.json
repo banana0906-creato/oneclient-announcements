@@ -1,7 +1,7 @@
 {
-  "version": "2.14.8",
-  "notes": "2.14.8 支援極限 FPS 獨立更新。相容的 cpvp 有新版時，開啟啟動器即可一鍵更新模組。也可在實例設定檢查更新或回復上一版。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.8",
-  "dmg_sha256": "35bcc9f170a0a0cc965aeccc98d94312604997bb788d3025bee1ec9bc4710ac4",
-  "dmg_size": 36558954
+  "version": "2.14.9",
+  "notes": "2.14.9 支援在啟動器內下載後續更新，顯示進度、速度與預估剩餘時間。驗證後自動替換並重開。首次下載私人更新需要此儲存庫的唯讀細部權杖，可儲存在 Mac 鑰匙圈。2.14.8 本次升級仍使用舊下載流程。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.9",
+  "dmg_sha256": "858793b707badf8127d284679cb1e832ab2ab11d1580f34665a001088c748ca7",
+  "dmg_size": 36578547
 }
