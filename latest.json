@@ -1,5 +1,7 @@
 {
-  "version": "2.14.5",
-  "notes": "Apple Silicon 版新增 Extreme FPS 1.2.0。開啟新版時，相容的 cpvp 實例會收到推薦，點「安裝到 cpvp」即可使用。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.5"
+  "version": "2.14.6",
+  "notes": "Apple Silicon 版新增「更新並重新開啟」。安裝 2.14.6 後，下次有新版時可一鍵下載、驗證、替換並重開啟動器。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.6",
+  "dmg_sha256": "946bd06f4243a541aee0298bcb003fafc9e49dc7e9f8820522aeb1c3fdd885bd",
+  "dmg_size": 36483087
 }
