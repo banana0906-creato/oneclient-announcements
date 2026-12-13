@@ -1,0 +1,8 @@
+{
+  "version": "1.3.0-beta.1",
+  "minecraft": "26.3",
+  "fabric_loader_min": "0.20.1",
+  "sodium": "0.9.4",
+  "size": 14737,
+  "sha256": "1d96527c5caed07a9106c3eb58b81abd5fd7c0dc4a02cf97b5d3813ffa8ed34c"
+}
