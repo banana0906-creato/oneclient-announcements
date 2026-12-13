@@ -1,7 +1,7 @@
 {
-  "version": "2.14.7",
-  "notes": "2.14.7 內建 Extreme FPS 1.3.0-beta.1。相容的 cpvp 實例可選擇安裝測試版，並在實例設定內回復 1.2.0。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.7",
-  "dmg_sha256": "0f435b855c1b03f79af9388a1c5eca1763480cf607edf26b1324c732a6638bb9",
-  "dmg_size": 36515416
+  "version": "2.14.8",
+  "notes": "2.14.8 支援極限 FPS 獨立更新。相容的 cpvp 有新版時，開啟啟動器即可一鍵更新模組。也可在實例設定檢查更新或回復上一版。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.8",
+  "dmg_sha256": "35bcc9f170a0a0cc965aeccc98d94312604997bb788d3025bee1ec9bc4710ac4",
+  "dmg_size": 36558954
 }
