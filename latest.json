@@ -1,7 +1,7 @@
 {
-  "version": "2.14.9",
-  "notes": "2.14.9 支援在啟動器內下載後續更新，顯示進度、速度與預估剩餘時間。驗證後自動替換並重開。首次下載私人更新需要此儲存庫的唯讀細部權杖，可儲存在 Mac 鑰匙圈。2.14.8 本次升級仍使用舊下載流程。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.9",
-  "dmg_sha256": "858793b707badf8127d284679cb1e832ab2ab11d1580f34665a001088c748ca7",
-  "dmg_size": 36578547
+  "version": "2.14.10",
+  "notes": "2.14.10 一鍵升級可在新實例中更新模組、資源包和光影包，支援極限 FPS 26.4。首次使用區網移植請先啟動 Windows 主機並配對。Windows 原生引擎支援符合條件的 Fabric Java 模組，已實測 Fast XP 從 26.3 移植至 26.4。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.10",
+  "dmg_sha256": "0ea4b6868da90b4f553b79640c18ea0780319fc9eace4542589a425eecb0dc4d",
+  "dmg_size": 40742368
 }
