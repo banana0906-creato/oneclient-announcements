@@ -1,7 +1,7 @@
 {
-  "version": "2.14.10",
-  "notes": "2.14.10 一鍵升級可在新實例中更新模組、資源包和光影包，支援極限 FPS 26.4。首次使用區網移植請先啟動 Windows 主機並配對。Windows 原生引擎支援符合條件的 Fabric Java 模組，已實測 Fast XP 從 26.3 移植至 26.4。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.10",
-  "dmg_sha256": "0ea4b6868da90b4f553b79640c18ea0780319fc9eace4542589a425eecb0dc4d",
-  "dmg_size": 40742368
+  "version": "2.14.11",
+  "notes": "2.14.11 改善下次更新流程。授權可用時會背景預下載，支援斷點續傳和自動重試。點「更新」後驗證、替換並重開，原作者消息不再開啟下載頁。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.11",
+  "dmg_sha256": "b1792b3d32657b72084b5251976ba1c8a618b03370e217c0e95d803ec841a72b",
+  "dmg_size": 40757685
 }
