@@ -1,7 +1,9 @@
 {
-  "version": "2.14.11",
-  "notes": "2.14.11 改善下次更新流程。授權可用時會背景預下載，支援斷點續傳和自動重試。點「更新」後驗證、替換並重開，原作者消息不再開啟下載頁。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.11",
-  "dmg_sha256": "b1792b3d32657b72084b5251976ba1c8a618b03370e217c0e95d803ec841a72b",
-  "dmg_size": 40757685
+  "version": "2.14.12",
+  "notes": "內建極限 FPS 2.0，相容的 cpvp 會自動套用。視距上限預設為 6 區塊，並關閉雲與實體陰影。可在實例設定回復。下次自製版更新優先使用分段下載，原作者版可另外安裝。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.12",
+  "dmg_sha256": "8612d83614a9a8258d1282c07f8471abb8c2b116a7fed3b5271695177bd94672",
+  "dmg_size": 40886300,
+  "app_sha256": "42e2297691231356fe897ce4daea4cf3b2b24131ccdc12eccc23ce99f9adc17f",
+  "app_size": 37671355
 }
