@@ -1,9 +1,9 @@
 {
-  "version": "2.14.12",
-  "notes": "內建極限 FPS 2.0，相容的 cpvp 會自動套用。視距上限預設為 6 區塊，並關閉雲與實體陰影。可在實例設定回復。下次自製版更新優先使用分段下載，原作者版可另外安裝。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.12",
-  "dmg_sha256": "8612d83614a9a8258d1282c07f8471abb8c2b116a7fed3b5271695177bd94672",
-  "dmg_size": 40886300,
-  "app_sha256": "42e2297691231356fe897ce4daea4cf3b2b24131ccdc12eccc23ce99f9adc17f",
-  "app_size": 37671355
+  "version": "2.14.13",
+  "notes": "26.3 → 26.4 Fabric 一鍵升級會先找現成版本，最多六個缺版的開源 Java 模組可透過公開移植庫重編。識別資料可能公開，產物加密。首次使用需專用權杖，不需要管理員權限。未通過驗證的原檔保留停用。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.13",
+  "dmg_sha256": "46cf83e932f2f111257e585e866bc3e2eec783591ed8835c81c0b38ec462a719",
+  "dmg_size": 41833761,
+  "app_sha256": "91f3a9db3ca1d9fe8e26518a9430fa82522ba0fb820b50848c4b90fdabb7e1bd",
+  "app_size": 38567451
 }
