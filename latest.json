@@ -1,9 +1,10 @@
 {
-  "version": "2.14.13",
-  "notes": "26.3 → 26.4 Fabric 一鍵升級會先找現成版本，最多六個缺版的開源 Java 模組可透過公開移植庫重編。識別資料可能公開，產物加密。首次使用需專用權杖，不需要管理員權限。未通過驗證的原檔保留停用。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.13",
-  "dmg_sha256": "46cf83e932f2f111257e585e866bc3e2eec783591ed8835c81c0b38ec462a719",
-  "dmg_size": 41833761,
-  "app_sha256": "91f3a9db3ca1d9fe8e26518a9430fa82522ba0fb820b50848c4b90fdabb7e1bd",
-  "app_size": 38567451
+  "version": "2.14.14",
+  "core_version": "2.15.0",
+  "notes": "自製版 2.14.14 已整合 OneClient 2.15.0 核心，保留一鍵升級、加密移植與極限 FPS。這次請按更新。之後含新版核心的整合包會自動下載、驗證並重開。可在啟動器設定左下角查看兩個版本。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.14",
+  "dmg_sha256": "0c73e18e15acfbaad5f4e80c34428876352fde9cf2a79aa81ff98716a9b4b7e9",
+  "dmg_size": 43043742,
+  "app_sha256": "3d4cdbbef56ddd3c2fa176decdc41f507531c2d6783f419f346d871a8fda0ef8",
+  "app_size": 39710403
 }
