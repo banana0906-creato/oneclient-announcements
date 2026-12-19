@@ -1,10 +1,10 @@
 {
-  "version": "2.14.16",
+  "version": "2.14.17",
   "core_version": "2.16.0",
-  "notes": "OneClient Upgrade Edition 2.14.16 · OneClient 2.16.0。啟動器優先讀取已驗證的區網更新，無法連線時改用 GitHub。新增相容模組更新通知、分版本模組快取和加密移植回收。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.16",
-  "dmg_sha256": "6d7aa68f73d7c42c318bf10e0a5d214683201c7ea7c7560babf610f9f3b26b93",
-  "dmg_size": 42417297,
-  "app_sha256": "6b46cd3391ee0bc0062c01edc9eea3a1fccabc37faf2423a3b204bd1a4f0c7ea",
-  "app_size": 39096462
+  "notes": "OneClient Upgrade Edition 2.14.17 · OneClient 2.16.0。修正一鍵升級的實例名稱長度限制。新名稱保留完整目標版本，遇到同名自動編號，原實例名稱不變。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.17",
+  "dmg_sha256": "fcab5024e954862ad17c923e256388af1d1c50b85776950860bf5fadb245554b",
+  "dmg_size": 42421474,
+  "app_sha256": "0db49e01ff6b40fd5c1a3cb7c9250ce75e3027454adf150a48e98581f39924da",
+  "app_size": 39095333
 }
