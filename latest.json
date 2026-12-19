@@ -1,10 +1,10 @@
 {
-  "version": "2.14.15",
+  "version": "2.14.16",
   "core_version": "2.16.0",
-  "notes": "自製版 2.14.15 已整合 OneClient 2.16.0 核心，保留一鍵升級、加密移植與極限 FPS。新版核心會自動下載、驗證並重開。可在啟動器設定左下角查看兩個版本。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.15",
-  "dmg_sha256": "686626b49e1764a6f3283bcdc2d5673c44e17f51da9185b5416a73ad07313abc",
-  "dmg_size": 42245120,
-  "app_sha256": "505b64fef3ff73618779c3cab792fd38e123d2da09794b57bae616818c0afe7c",
-  "app_size": 38917058
+  "notes": "OneClient Upgrade Edition 2.14.16 · OneClient 2.16.0。啟動器優先讀取已驗證的區網更新，無法連線時改用 GitHub。新增相容模組更新通知、分版本模組快取和加密移植回收。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.16",
+  "dmg_sha256": "6d7aa68f73d7c42c318bf10e0a5d214683201c7ea7c7560babf610f9f3b26b93",
+  "dmg_size": 42417297,
+  "app_sha256": "6b46cd3391ee0bc0062c01edc9eea3a1fccabc37faf2423a3b204bd1a4f0c7ea",
+  "app_size": 39096462
 }
