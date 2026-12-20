@@ -1,10 +1,10 @@
 {
-  "version": "2.14.25",
+  "version": "2.14.26",
   "core_version": "2.16.0",
-  "notes": "OneClient Upgrade Edition 2.14.25 · OneClient 2.16.0。每次更新後，第一次啟動各個 Fabric 26.3、26.4 或 26.4.1 實例時檢查缺少的優化模組。可選一鍵安裝並啟動或略過並啟動，已齊全時直接啟動。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.25",
-  "dmg_sha256": "e5e2c0efb8e1327712af06784b364c5fcfdc1a7266c9aa3314acef86865a9138",
-  "dmg_size": 42730200,
-  "app_sha256": "d3bfe94b0ca106f61a8372fed063630ff7c880abeb6af0b7a7096f0f85da6b23",
-  "app_size": 39377299
+  "notes": "OneClient Upgrade Edition 2.14.26 · OneClient 2.16.0。Fabric 26.3 升級到 26.4.1 時優先找作者發布的對應版本，逐檔核對 26.4 相容範圍，補查必要相依。改善內嵌模組辨識、移植失敗重試和個別原因。請從原實例重新升級。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.26",
+  "dmg_sha256": "04800b7c61b08a5da27561baeabe24c28cef1a9503500b70e2cd506fc39015fb",
+  "dmg_size": 42731414,
+  "app_sha256": "0105c261f4646271b0cbd0971f7d2279dee174532d38600e44c4dad466c7ad14",
+  "app_size": 39397712
 }
