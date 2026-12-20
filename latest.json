@@ -1,10 +1,10 @@
 {
-  "version": "2.14.18",
+  "version": "2.14.19",
   "core_version": "2.16.0",
-  "notes": "OneClient Upgrade Edition 2.14.18 · OneClient 2.16.0。優先使用 Finder 已連線的 APP 共用，讀取中斷會重試。GitHub 備援只使用鑰匙圈已有的授權，不再跳出權杖輸入框。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.18",
-  "dmg_sha256": "38bf6432c6a7080cf65ee9b3562f05d66a4d96f2483a3a0eb807f7247c8885f2",
-  "dmg_size": 42420523,
-  "app_sha256": "64f15f4813df38a68d730b95a6f7b465cb3592923452e048e08cf16c9e290a78",
-  "app_size": 39092773
+  "notes": "OneClient Upgrade Edition 2.14.19 · OneClient 2.16.0。材質包、光影包和模組可依實例版本篩選。支援檢查相容新版，保留無法確認及不相容的檔案。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.19",
+  "dmg_sha256": "be1637a567e702026930a434e8f7f57c0544c29129d735ddec4dae10d940b4c8",
+  "dmg_size": 42476464,
+  "app_sha256": "6c4a69bb8e92a842621a0050ccc854798a93b2b8662aba237d1070be6e42cad7",
+  "app_size": 39144661
 }
