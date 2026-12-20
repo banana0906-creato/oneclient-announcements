@@ -1,10 +1,10 @@
 {
-  "version": "2.14.21",
+  "version": "2.14.22",
   "core_version": "2.16.0",
-  "notes": "OneClient Upgrade Edition 2.14.21 · OneClient 2.16.0。修正模組授權判斷。Fabric 26.3 升到 26.4 或 26.4.1 時，家中 APP 共用可交由 Windows 分批移植，每批最多 6 個。顯示移植成功、失敗與略過數量，逐項原因記在新實例的 upgrade-report.json。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.21",
-  "dmg_sha256": "8696278418effa6cb0f8eee3eb58f9ba3777831cd364141f481fb0af52a7a49f",
-  "dmg_size": 42508707,
-  "app_sha256": "885356cdbc5c8c51e8e58a342d61c1a6a441b5beaea7f03200bed45fbf905688",
-  "app_size": 39181317
+  "notes": "OneClient Upgrade Edition 2.14.22 · OneClient 2.16.0。升級 Fabric 新實例時先備份再移除可安全判定的重複與硬衝突模組，保留 Polydium 和 Iris。獨立實例設定新增「遊戲內清晰文字」套用與還原。包含 2.14.21 的 APP 分批移植與授權辨識修正。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.22",
+  "dmg_sha256": "d5b85e485f92cafb809952fc74f8823235c12db8396e4280c98477cfab5dee2a",
+  "dmg_size": 42537057,
+  "app_sha256": "0fd8d4a0bc2d6cc631a04e0585d1f028541cb55c66d9af0c020d9ebd69b3885b",
+  "app_size": 39204541
 }
