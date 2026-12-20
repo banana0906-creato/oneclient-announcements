@@ -1,10 +1,10 @@
 {
-  "version": "2.14.23",
+  "version": "2.14.24",
   "core_version": "2.16.0",
-  "notes": "OneClient Upgrade Edition 2.14.23 · OneClient 2.16.0。在實例的「世界」匯入原版存檔或檢查資料包，僅在副本修復或隔離。獨立實例設定新增「中文選單」字型測試，可還原。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.23",
-  "dmg_sha256": "0703114b728f5c911a3c6a2dd7bce1d7f5ce714e3938c5e77acce1b8d21334bc",
-  "dmg_size": 42650115,
-  "app_sha256": "04684c7d17515f64a8fb87e997f7cbcaa6bfab3b5e9756e0dcfd7b53e20bb337",
-  "app_size": 39306184
+  "notes": "OneClient Upgrade Edition 2.14.24 · OneClient 2.16.0。新建 Fabric 實例時可自動補裝優化模組。26.3 和 26.4 最多 7 款，26.4.1 最多 6 款，依需要加入 Fabric API。預設開啟，可在建立前關閉，完成後顯示結果。保留原有極限 FPS 和既有實例。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.24",
+  "dmg_sha256": "8306fb08a73a36077a8c2b7e148c58c03b951f8cc6fb01033f082327cfda3166",
+  "dmg_size": 42718215,
+  "app_sha256": "8c0197255290f54a63da59c267cf9dbdf2ca3c53bb62120149c460c24d89ab3f",
+  "app_size": 39352792
 }
