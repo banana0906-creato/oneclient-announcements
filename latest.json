@@ -1,10 +1,10 @@
 {
-  "version": "2.14.20",
+  "version": "2.14.21",
   "core_version": "2.16.0",
-  "notes": "OneClient Upgrade Edition 2.14.20 · OneClient 2.16.0。支援 Fabric 26.3 升級至 26.4 或 26.4.1，新增分階段進度條、目前處理的模組與數量。找不到相容版時，每次最多派送 6 個符合條件的開源 Java 模組，結果加密並核對目標版本。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.20",
-  "dmg_sha256": "b40b16a5bdabeb70bfcc2725dc259625b13a80672526741075de145341e97b67",
-  "dmg_size": 42495044,
-  "app_sha256": "2cceba8d9829fe0668d7d3078d0696c0ad7f5ba390fa7a2ef0e9e5d11339e4c6",
-  "app_size": 39159125
+  "notes": "OneClient Upgrade Edition 2.14.21 · OneClient 2.16.0。修正模組授權判斷。Fabric 26.3 升到 26.4 或 26.4.1 時，家中 APP 共用可交由 Windows 分批移植，每批最多 6 個。顯示移植成功、失敗與略過數量，逐項原因記在新實例的 upgrade-report.json。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.21",
+  "dmg_sha256": "8696278418effa6cb0f8eee3eb58f9ba3777831cd364141f481fb0af52a7a49f",
+  "dmg_size": 42508707,
+  "app_sha256": "885356cdbc5c8c51e8e58a342d61c1a6a441b5beaea7f03200bed45fbf905688",
+  "app_size": 39181317
 }
