@@ -1,10 +1,10 @@
 {
-  "version": "2.14.22",
+  "version": "2.14.23",
   "core_version": "2.16.0",
-  "notes": "OneClient Upgrade Edition 2.14.22 · OneClient 2.16.0。升級 Fabric 新實例時先備份再移除可安全判定的重複與硬衝突模組，保留 Polydium 和 Iris。獨立實例設定新增「遊戲內清晰文字」套用與還原。包含 2.14.21 的 APP 分批移植與授權辨識修正。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.22",
-  "dmg_sha256": "d5b85e485f92cafb809952fc74f8823235c12db8396e4280c98477cfab5dee2a",
-  "dmg_size": 42537057,
-  "app_sha256": "0fd8d4a0bc2d6cc631a04e0585d1f028541cb55c66d9af0c020d9ebd69b3885b",
-  "app_size": 39204541
+  "notes": "OneClient Upgrade Edition 2.14.23 · OneClient 2.16.0。在實例的「世界」匯入原版存檔或檢查資料包，僅在副本修復或隔離。獨立實例設定新增「中文選單」字型測試，可還原。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.23",
+  "dmg_sha256": "0703114b728f5c911a3c6a2dd7bce1d7f5ce714e3938c5e77acce1b8d21334bc",
+  "dmg_size": 42650115,
+  "app_sha256": "04684c7d17515f64a8fb87e997f7cbcaa6bfab3b5e9756e0dcfd7b53e20bb337",
+  "app_size": 39306184
 }
