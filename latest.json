@@ -1,10 +1,10 @@
 {
-  "version": "2.14.26",
+  "version": "2.14.27",
   "core_version": "2.16.0",
-  "notes": "OneClient Upgrade Edition 2.14.26 · OneClient 2.16.0。Fabric 26.3 升級到 26.4.1 時優先找作者發布的對應版本，逐檔核對 26.4 相容範圍，補查必要相依。改善內嵌模組辨識、移植失敗重試和個別原因。請從原實例重新升級。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.26",
-  "dmg_sha256": "04800b7c61b08a5da27561baeabe24c28cef1a9503500b70e2cd506fc39015fb",
-  "dmg_size": 42731414,
-  "app_sha256": "0105c261f4646271b0cbd0971f7d2279dee174532d38600e44c4dad466c7ad14",
-  "app_size": 39397712
+  "notes": "OneClient Upgrade Edition 2.14.27 · OneClient 2.16.0。新建 26.3、26.4、26.4.1 實例時可選獨立目錄與 2 倍或 4 倍中文介面。實例設定新增「中文修復」，可檢查共用範圍、遊戲與 OneConfig 縮放及可能影響字型的資源包。套用前備份，可還原。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.27",
+  "dmg_sha256": "94cd5ff852f5b458e7cac9a32366e2f4045690d2a1ea50ab04045f7b01a4ff40",
+  "dmg_size": 43683469,
+  "app_sha256": "8a540e5d02aaa95c97248988a46bdba9814975cd4705a50a0abe37d659d0cf9b",
+  "app_size": 39423539
 }
