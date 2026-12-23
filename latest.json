@@ -1,10 +1,10 @@
 {
-  "version": "2.14.27",
+  "version": "2.14.28",
   "core_version": "2.16.0",
-  "notes": "OneClient Upgrade Edition 2.14.27 · OneClient 2.16.0。新建 26.3、26.4、26.4.1 實例時可選獨立目錄與 2 倍或 4 倍中文介面。實例設定新增「中文修復」，可檢查共用範圍、遊戲與 OneConfig 縮放及可能影響字型的資源包。套用前備份，可還原。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.27",
-  "dmg_sha256": "94cd5ff852f5b458e7cac9a32366e2f4045690d2a1ea50ab04045f7b01a4ff40",
-  "dmg_size": 43683469,
-  "app_sha256": "8a540e5d02aaa95c97248988a46bdba9814975cd4705a50a0abe37d659d0cf9b",
-  "app_size": 39423539
+  "notes": "OneClient Upgrade Edition 2.14.28 · OneClient 2.16.0。改善 Mac 遊戲主選單中文斷筆。啟動 26.3、26.4、26.4.1 時預設關閉 PolyCompose 額外的字形加粗，保留自訂值。更新後請重新啟動遊戲。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.28",
+  "dmg_sha256": "1efd389feae5cc2d6082b0165a4479b7371ebb285259183aa17a01b5dc26b8f7",
+  "dmg_size": 42889140,
+  "app_sha256": "e6b8399684971900301f8ba7152c6616804e61f4d618162c7fc6efcec1f588d6",
+  "app_size": 39547346
 }
