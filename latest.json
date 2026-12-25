@@ -1,10 +1,10 @@
 {
-  "version": "2.14.30",
+  "version": "2.14.31",
   "core_version": "2.16.1",
-  "notes": "OneClient Upgrade Edition 2.14.30 · 核心 2.16.1。新增「實例 → 設定 → 詳細效能紀錄」，支援 Fabric 26.3、26.4、26.4.1（Loader 0.20.1 以上）。所有支援的實例預設記錄前景遊玩，分別用匿名代碼同步至家中已連線 APP 共用。暖機 60 秒後，正常結束遊戲可查看每秒、每分鐘及整場報表。可改僅存本機或關閉。保留原畫質及模組設定。",
-  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.30",
-  "dmg_sha256": "ef9e14486355d38d778902bd755775f5907726e7d703a1524135db0474527d9c",
-  "dmg_size": 43444684,
-  "app_sha256": "35259bda3129aeb664fb7ebb2e73059e6fa92fb81edd8912bbc9bb79922d14ef",
-  "app_size": 40056140
+  "notes": "OneClient Upgrade Edition 2.14.31 · 核心 2.16.1。Apple Silicon 的 Fabric 26.3、26.4、26.4.1 相容實例會自動套用高 FPS，預設視距上限 3 區塊，可改為 4。保留解析度、字型、既有模組與自訂參數。需原生 Java 25 以上、Fabric Loader 0.20.1 以上與相容的 Sodium 0.9.4。到「實例 → 設定 → 高 FPS → 查看成效」可查上次啟動設定及遊玩統計。900 FPS 是實測目標，結果依硬體及場景而定。",
+  "download_page": "https://github.com/banana0906-creato/oneclient-upgrade/releases/tag/v2.14.31",
+  "dmg_sha256": "9b77226e915c36a78eef91a71402447bbf101202ae33bb5ff658ee615a1a983f",
+  "dmg_size": 43522095,
+  "app_sha256": "6b0874c098e59cb63de44d0bd24a90a2da1f045327934a6f0d94e8d771f128c4",
+  "app_size": 40108950
 }
